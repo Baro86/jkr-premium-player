@@ -1,2 +1,2 @@
-# jkr-premium-player
-JKR Premium Player Updates
+# Ayel Player
+Updates für Ayel Player (früher JKR Premium Player). Website: https://jkr-player.github.io/
